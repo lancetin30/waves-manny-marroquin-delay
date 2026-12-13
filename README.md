@@ -69,3 +69,4 @@ Yes. Insert it on an aux or bus track and send vocals, guitars, or drums into it
 Waves and Manny Marroquin Delay are trademarks of Waves Audio Ltd. This page is an unofficial quick-start guide and is not affiliated with or endorsed by Waves.
 
 <!-- m:9be7e2c425 -->
+
